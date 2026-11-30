@@ -2,6 +2,8 @@
 
 # 🛣️ RUTA B
 
+> **EN:** Gamified driving-theory course (Spanish DGT permit B) in a single dependency-free HTML file.
+
 ### Aprende el teórico del carnet de conducir **jugando**, no leyendo.
 
 Un curso completo del permiso B convertido en un viaje interactivo por carretera.
@@ -80,7 +82,7 @@ la explicación aparece igual y se recuerda mejor.
 ## ▶️ Cómo se usa
 
 ```bash
-git clone https://github.com/<tu-usuario>/RutaB.git
+git clone https://github.com/Skorpion02/RutaB.git
 cd RutaB
 open RutaB.html        # macOS · en Linux: xdg-open · en Windows: start
 ```
